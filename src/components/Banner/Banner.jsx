@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
 import './Banner.css';
-import Rocas from '../Rocas/Rocas';
 import { useSeccion } from '../../context/ContenidoContext';
 
 // Frases que se escriben y borran solas en el subtítulo
@@ -114,15 +113,14 @@ const Banner = () => {
   ];
 
   return (
-    <section id="inicio" className="hero-section">
+    <section id="inicio" className="hero-section tema-crema">
       <DecoracionHero />
-      <Rocas invertida />
 
       <div className="hero-content">
         {/* 1. Etiqueta de estado */}
         <div className="status-badge">
           <span className="status-dot"></span>
-          Disponible para nuevos proyectos ^^
+          Convirtiendo ideas en experiencias con cariño ✿
         </div>
 
         {/* 2. Título principal */}
@@ -161,8 +159,6 @@ const Banner = () => {
           ))}
         </ul>
       </div>
-
-      <Rocas />
     </section>
   );
 };

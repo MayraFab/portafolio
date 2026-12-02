@@ -6,7 +6,7 @@
   display: grid;
   place-items: center;
   padding: 1rem;
-  background: rgba(58, 51, 40, 0.5);
+  background: rgba(var(--cafe-rgb), 0.55);
   backdrop-filter: blur(4px);
   animation: aparecer 0.2s ease;
 }
@@ -16,10 +16,10 @@
   max-height: 90vh;
   display: flex;
   flex-direction: column;
-  background: #ffffff;
+  background: var(--crema);
   border-radius: var(--radio);
-  border-top: 4px solid var(--secundario);
-  box-shadow: 0 30px 80px rgba(58, 51, 40, 0.3);
+  border-top: 4px solid var(--rosa);
+  box-shadow: 0 30px 80px rgba(var(--cafe-rgb), 0.3);
   overflow: hidden;
 }
 
@@ -130,10 +130,10 @@
   gap: 1rem;
   padding: 0.55rem 0.6rem 0.55rem 1.1rem;
   border-radius: 999px;
-  background: var(--secundario);
-  color: #ffffff;
+  background: var(--cafe);
+  color: var(--crema);
   font-size: 0.85rem;
-  box-shadow: 0 12px 30px rgba(58, 51, 40, 0.3);
+  box-shadow: 0 12px 30px rgba(var(--cafe-rgb), 0.3);
   max-width: calc(100vw - 2rem);
 }
 
@@ -148,8 +148,8 @@
   padding: 0.35rem 0.9rem;
   border-radius: 999px;
   border: none;
-  background: #ffffff;
-  color: var(--secundario);
+  background: var(--rosa);
+  color: var(--cafe);
   font-weight: 700;
   cursor: pointer;
 }
@@ -205,7 +205,7 @@
 
 .boton-editar:hover {
   background: var(--secundario);
-  color: #fff;
+  color: var(--crema);
 }
 
 .boton-eliminar {

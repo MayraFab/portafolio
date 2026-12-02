@@ -1,8 +1,15 @@
 .footer {
   position: relative;
-  padding: 3rem 1rem;
-  border-top: 1px solid var(--borde);
-  background: var(--dominante);
+  padding: calc(3rem + var(--curva-seccion) / 2) 1rem 3rem;
+  margin-top: calc(var(--curva-seccion) * -1);
+  border-radius: var(--curva-seccion) var(--curva-seccion) 0 0;
+  background: var(--cafe);
+}
+
+.footer-logo {
+  width: 54px;
+  margin-bottom: 0.6rem;
+  --logo-acento: var(--rosa);
 }
 
 .footer-contenido {
@@ -16,12 +23,13 @@
 
 .footer-nombre {
   font-family: var(--fuente-titulos);
-  font-weight: 700;
-  font-size: 1.2rem;
+  font-weight: 600;
+  font-size: 1.3rem;
 }
 
 .footer-acento {
   color: var(--acento-texto);
+  font-style: italic;
 }
 
 .footer-pregunta {

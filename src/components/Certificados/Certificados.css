@@ -132,7 +132,8 @@
 
 .certificado-card:hover {
   transform: translateY(-4px);
-  border-color: var(--resalte);
+  border-color: var(--cafe);
+  box-shadow: var(--sombra);
 }
 
 /* Ícono de línea negra dentro de un círculo beige */
@@ -145,7 +146,7 @@
   border-radius: 50%;
   background: var(--beige);
   border: 1px solid var(--borde);
-  color: #1f1b16;
+  color: var(--cafe);
 }
 
 .certificado-titulo {
@@ -205,7 +206,7 @@
   display: grid;
   place-items: center;
   padding: 1rem;
-  background: rgba(58, 51, 40, 0.55);
+  background: rgba(var(--cafe-rgb), 0.6);
   backdrop-filter: blur(4px);
   animation: aparecer 0.2s ease;
 }
@@ -217,7 +218,7 @@
   flex-direction: column;
   background: var(--superficie);
   border-radius: var(--radio);
-  box-shadow: 0 30px 80px rgba(58, 51, 40, 0.35);
+  box-shadow: 0 30px 80px rgba(var(--cafe-rgb), 0.35);
   overflow: hidden;
 }
 

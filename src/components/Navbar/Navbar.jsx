@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import './Navbar.css';
+import Logo from '../Logo/Logo';
 
 // Enlaces del menú: cada uno apunta al id de una sección
 const links = [
@@ -16,7 +17,7 @@ const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   // Porcentaje recorrido del portafolio (barra de progreso)
   const [progreso, setProgreso] = useState(0);
-  // Arriba del todo el navbar se funde con las rocas del inicio (sin borde)
+  // Arriba del todo el navbar se funde con el inicio (sin borde)
   const [enInicio, setEnInicio] = useState(true);
 
   useEffect(() => {
@@ -34,11 +35,9 @@ const Navbar = () => {
   return (
     <nav className={`navbar ${enInicio ? 'navbar-inicio' : ''}`} aria-label="Navegación principal">
       {/* Logo: lleva al inicio */}
-      <a href="#inicio" className="navbar-logo" onClick={() => setIsOpen(false)}>
-        <span className="logo-tag">&lt;</span>
-        Mayra<span className="logo-acento">.dev</span>
-        <span className="logo-tag"> /&gt;</span>
-        {/* Destello dorado que brilla de vez en cuando */}
+      <a href="#inicio" className="navbar-logo" aria-label="May, ir al inicio" onClick={() => setIsOpen(false)}>
+        <Logo className="navbar-logo-icono" titulo="" />
+        {/* Destello rosa que brilla de vez en cuando */}
         <span className="logo-destello" aria-hidden="true">✦</span>
       </a>
 

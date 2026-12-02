@@ -2,7 +2,7 @@
   background: var(--superficie);
   border: 1px solid var(--borde);
   border-radius: var(--radio);
-  box-shadow: var(--sombra), 0 0 0 1px rgba(var(--resalte-rgb), 0.04), 0 0 80px rgba(var(--resalte-rgb), 0.08);
+  box-shadow: var(--sombra), 0 0 80px rgba(var(--rosa-rgb), 0.25);
   overflow: hidden;
   cursor: text;
 }
@@ -22,9 +22,9 @@
   border-radius: 50%;
 }
 
-.punto-1 { background: var(--acento); }
-.punto-2 { background: var(--resalte); }
-.punto-3 { background: var(--borde); }
+.punto-1 { background: var(--rosa); }
+.punto-2 { background: var(--salvia); }
+.punto-3 { background: var(--rosa-claro); }
 
 .terminal-titulo {
   flex: 1;
@@ -56,9 +56,9 @@
   margin-bottom: 0.25rem;
 }
 
-/* Prompt "may@web:~$" en verde más oscuro para diferenciarlo del texto */
+/* Prompt "may@web:~$" en rosa para diferenciarlo del texto */
 .prompt {
-  color: #f0ece9;
+  color: var(--rosa);
   font-weight: 700;
 }
 
@@ -195,7 +195,7 @@
   padding: 1.4rem;
   background: var(--superficie);
   border: 1px solid var(--borde);
-  border-top: 4px solid var(--acento);
+  border-top: 4px solid var(--cafe);
   border-radius: var(--radio);
   box-shadow: var(--sombra);
 }
@@ -224,8 +224,8 @@
   display: grid;
   place-items: center;
   background: var(--dominante);
-  border: 3px solid var(--secundario);
-  box-shadow: 0 0 0 5px var(--superficie), 0 0 0 6px var(--borde);
+  border: 3px solid var(--cafe);
+  box-shadow: 0 0 0 5px var(--superficie), 0 0 0 6px var(--salvia);
   margin-bottom: 1.1rem;
 }
 
@@ -304,7 +304,7 @@
   border-radius: 50%;
   background: var(--beige);
   border: 1px solid var(--borde);
-  color: #1f1b16;
+  color: var(--cafe);
 }
 
 @media (max-width: 900px) {

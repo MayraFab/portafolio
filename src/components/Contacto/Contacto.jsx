@@ -71,7 +71,7 @@ const Contacto = () => {
   };
 
   return (
-    <section id="contacto" className="section section-alt contacto-section">
+    <section id="contacto" className="section tema-rosa contacto-section">
       <div className="section-container reveal">
         <header className="section-header">
           <span className="section-kicker">06 · contacto</span>

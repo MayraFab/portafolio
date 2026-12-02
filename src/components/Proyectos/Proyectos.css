@@ -30,9 +30,9 @@
 }
 
 .filtro.activo {
-  background: var(--acento);
-  border-color: var(--acento-texto);
-  color: var(--sobre-acento);
+  background: var(--rosa);
+  border-color: var(--rosa);
+  color: var(--cafe);
 }
 
 .proyectos-grid {
@@ -55,8 +55,8 @@
 }
 
 .proyecto-card:hover {
-  border-color: var(--resalte);
-  box-shadow: var(--sombra), 0 0 40px rgba(var(--resalte-rgb), 0.12);
+  border-color: var(--rosa);
+  box-shadow: 0 24px 50px rgba(0, 0, 0, 0.28), 0 0 0 3px rgba(var(--rosa-rgb), 0.45);
 }
 
 .proyecto-barra {
@@ -115,7 +115,7 @@
 }
 
 .portada-iot {
-  background-color: var(--taupe-suave);
+  background-color: #f3e9dc;
   background-image:
     linear-gradient(rgba(var(--resalte-rgb), 0.12) 1px, transparent 1px),
     linear-gradient(90deg, rgba(var(--resalte-rgb), 0.12) 1px, transparent 1px);
@@ -128,10 +128,10 @@
   display: grid;
   place-items: center;
   border-radius: 50%;
-  background: #ffffff;
+  background: var(--crema);
   border: 1px solid var(--borde);
-  color: #1f1b16;
-  box-shadow: 0 10px 24px rgba(74, 60, 40, 0.12);
+  color: var(--cafe);
+  box-shadow: 0 10px 24px rgba(var(--cafe-rgb), 0.12);
   transition: transform 0.4s ease;
 }
 
@@ -236,7 +236,7 @@
   border-radius: 50%;
   background: var(--beige);
   border: 1px solid var(--borde);
-  color: #1f1b16;
+  color: var(--cafe);
 }
 
 .bloqueado-titulo {

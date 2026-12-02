@@ -2,8 +2,7 @@ import { useEffect, useState } from 'react';
 import './OndaSismica.css';
 
 /*
-  Inspirado en Toph Beifong, que "ve" sintiendo las vibraciones de la tierra:
-  cada clic en la página genera una onda suave que se expande desde ese punto.
+  Cada clic en la página genera una onda suave (salvia y rosa) que se expande desde ese punto.
 */
 const OndaSismica = () => {
   const [ondas, setOndas] = useState([]);

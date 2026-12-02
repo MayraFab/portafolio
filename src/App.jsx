@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import Navbar from './components/Navbar/Navbar';
 import Banner from './components/Banner/Banner';
 import Perfil from './components/Perfil/Perfil';
@@ -9,11 +9,16 @@ import Certificados from './components/Certificados/Certificados';
 import Contacto from './components/Contacto/Contacto';
 import Footer from './components/Footer/Footer';
 import OndaSismica from './components/OndaSismica/OndaSismica';
+import Intro from './components/Intro/Intro';
 import { AdminProvider } from './context/AdminContext';
 import { ContenidoProvider } from './context/ContenidoContext';
 import './index.css';
 
 function App() {
+  // Pantalla de bienvenida con el logo (se muestra una vez por carga)
+  const [conIntro, setConIntro] = useState(true);
+  const terminarIntro = useCallback(() => setConIntro(false), []);
+
   // Hace aparecer suavemente cada elemento con la clase .reveal al llegar a él
   useEffect(() => {
     const observador = new IntersectionObserver(
@@ -56,6 +61,7 @@ function App() {
         </main>
         <Footer />
         <OndaSismica />
+        {conIntro && <Intro alTerminar={terminarIntro} />}
       </ContenidoProvider>
     </AdminProvider>
   );

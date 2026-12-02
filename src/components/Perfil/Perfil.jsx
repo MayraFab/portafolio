@@ -213,7 +213,7 @@ const Perfil = () => {
   };
 
   return (
-    <section id="sobre-mi" className="section sobre-mi-section">
+    <section id="sobre-mi" className="section tema-salvia sobre-mi-section">
       <div className="section-container reveal">
         <header className="section-header">
           <span className="section-kicker">01 · perfil</span>

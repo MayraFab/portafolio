@@ -84,7 +84,7 @@ const Proyectos = () => {
   const guardar = (datos) => (formulario === 'nuevo' ? agregar(datos) : editar(formulario, datos));
 
   return (
-    <section id="proyectos" className="section section-alt">
+    <section id="proyectos" className="section tema-salvia">
       <div className="section-container reveal">
         <header className="section-header">
           <span className="section-kicker">04 · proyectos</span>

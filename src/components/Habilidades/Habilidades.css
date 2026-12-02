@@ -46,7 +46,7 @@
   border-radius: 12px;
   background: var(--beige);
   border: 1px solid var(--borde);
-  color: #1f1b16;
+  color: var(--cafe);
 }
 
 .blanda-nombre {
@@ -93,7 +93,7 @@
 .area-icono {
   display: grid;
   place-items: center;
-  color: #1f1b16;
+  color: var(--cafe);
 }
 
 .area-nombre {

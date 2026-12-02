@@ -80,7 +80,7 @@ const Certificados = () => {
   const guardar = (datos) => (formulario === 'nuevo' ? agregar(datos) : editar(formulario, datos));
 
   return (
-    <section id="certificados" className="section">
+    <section id="certificados" className="section tema-crema">
       <div className="section-container reveal">
         <header className="section-header">
           <span className="section-kicker">05 · certificados</span>

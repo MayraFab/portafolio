@@ -48,7 +48,7 @@ const TechStack = () => {
   const guardar = (datos) => (formulario === 'nueva' ? agregar(datos) : editar(formulario, datos));
 
   return (
-    <section id="tech-stack" className="section">
+    <section id="tech-stack" className="section tema-crema">
       <div className="section-container reveal">
         <header className="section-header">
           <span className="section-kicker">03 · tech stack</span>

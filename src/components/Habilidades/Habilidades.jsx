@@ -48,7 +48,7 @@ const Habilidades = () => {
   const configForm = formulario && formularios[formulario.seccion];
 
   return (
-    <section id="habilidades" className="section section-alt">
+    <section id="habilidades" className="section tema-rosa-pastel">
       <div className="section-container reveal">
         <header className="section-header">
           <span className="section-kicker">02 · habilidades</span>

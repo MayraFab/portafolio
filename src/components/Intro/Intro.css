@@ -1,0 +1,171 @@
+/* =========================================
+   INTRO: fondo café, cinta que llega desde la izquierda y logo que se anuda al centro
+========================================= */
+html.intro-activa {
+  overflow: hidden;
+}
+
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  background: var(--cafe);
+  color: var(--crema);
+  cursor: pointer;
+  overflow: hidden;
+  clip-path: inset(0 0 0 0);
+  --logo-color: var(--crema);
+  --logo-acento: var(--rosa);
+}
+
+/* Brillo muy suave detrás del logo */
+.intro::before {
+  content: '';
+  position: absolute;
+  width: min(70vw, 520px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(var(--rosa-rgb), 0.16), transparent);
+  opacity: 0;
+  animation: intro-brillo 1.6s 1.2s ease both;
+}
+
+@keyframes intro-brillo {
+  to { opacity: 1; }
+}
+
+/* ---------- Cintas ---------- */
+.intro-cintas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.intro-cinta {
+  fill: none;
+  stroke: var(--crema);
+  stroke-width: 5;
+  stroke-linecap: round;
+  stroke-dasharray: 0.38 1.5;
+  stroke-dashoffset: 0.38;
+  animation: cinta-vuela 1.5s 0.1s cubic-bezier(0.55, 0.05, 0.3, 1) forwards;
+}
+
+.intro-cinta-rosa {
+  stroke: var(--rosa);
+  stroke-width: 3.5;
+  animation-delay: 0.22s;
+}
+
+@keyframes cinta-vuela {
+  to { stroke-dashoffset: -1; }
+}
+
+/* ---------- Logo ---------- */
+.intro-centro {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.4rem;
+  transition: transform 0.6s cubic-bezier(0.7, 0, 0.2, 1), opacity 0.45s ease;
+}
+
+.intro-logo {
+  width: min(48vw, 230px);
+  animation: logo-llega 1.5s 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@keyframes logo-llega {
+  0% {
+    opacity: 0;
+    transform: translateX(-32vw) rotate(-22deg) scale(0.55);
+  }
+  55% {
+    opacity: 1;
+    transform: translateX(0) rotate(5deg) scale(1.04);
+  }
+  80% {
+    transform: rotate(-2deg) scale(0.99);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+/* Cada trazo se dibuja como una cinta que se va anudando */
+.intro .logo-cinta,
+.intro .logo-luna {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: trazo 0.95s cubic-bezier(0.5, 0, 0.2, 1) forwards;
+}
+
+.intro .logo-luna {
+  fill-opacity: 0;
+  animation:
+    trazo 0.9s 0.6s cubic-bezier(0.5, 0, 0.2, 1) forwards,
+    rellenar 0.5s 1.4s ease forwards;
+}
+
+.intro .logo-cinta-acento { animation-delay: 0.7s; }
+.intro .logo-cinta:not(.logo-cinta-acento) { animation-delay: 0.85s; }
+.intro .logo-barbilla:nth-of-type(5) { animation-delay: 1.2s; }
+.intro .logo-barbilla:nth-of-type(6) { animation-delay: 1.3s; }
+
+.intro .logo-nudo {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: nudo 0.5s 1.75s cubic-bezier(0.3, 1.6, 0.5, 1) both;
+}
+
+@keyframes trazo {
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes rellenar {
+  to { fill-opacity: 1; }
+}
+
+@keyframes nudo {
+  from { transform: scale(0); }
+  to { transform: scale(1); }
+}
+
+.intro-saltar {
+  position: absolute;
+  bottom: 1.6rem;
+  font-family: var(--fuente-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: var(--rosa-claro);
+  opacity: 0;
+  animation: saltar-aparece 0.6s 1s ease forwards;
+}
+
+@keyframes saltar-aparece {
+  to { opacity: 0.55; }
+}
+
+/* ---------- Salida: el telón se levanta ---------- */
+.intro-saliendo {
+  pointer-events: none;
+  animation: telon 0.8s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+
+.intro-saliendo .intro-centro {
+  transform: translateY(-8vh) scale(0.9);
+  opacity: 0;
+}
+
+.intro-saliendo .intro-saltar {
+  display: none;
+}
+
+@keyframes telon {
+  to { clip-path: inset(0 0 100% 0); }
+}

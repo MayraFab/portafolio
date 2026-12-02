@@ -99,20 +99,20 @@
   gap: 0.45rem;
   padding: 0.5rem;
   border-radius: 12px;
-  /* Teclas blancas sobre el teclado verde: vuelven a usar los colores claros */
-  --texto: #3a3328;
-  --texto-suave: #6e6455;
-  --resalte: #5f6f45;
-  border: 1px solid #e3dbcc;
-  border-bottom: 6px solid #cfc3ad;
-  background: linear-gradient(180deg, #ffffff, #f6f0e5);
+  /* Teclas crema sobre el teclado café: vuelven a usar los colores claros */
+  --texto: var(--cafe);
+  --texto-suave: #6e5550;
+  --resalte: #5a6e4c;
+  border: 1px solid #f1e2dc;
+  border-bottom: 6px solid #d9c1b9;
+  background: linear-gradient(180deg, #fffaf4, #f8e6ea);
   color: var(--texto);
   cursor: pointer;
   transition: transform 0.08s ease, border-bottom-width 0.08s ease, box-shadow 0.2s ease;
 }
 
 .tecla:hover {
-  box-shadow: 0 0 0 2px #d3dcb5, 0 8px 24px rgba(0, 0, 0, 0.18);
+  box-shadow: 0 0 0 2px var(--salvia), 0 8px 24px rgba(0, 0, 0, 0.2);
 }
 
 .tecla:active,
@@ -122,7 +122,7 @@
 }
 
 .tecla.presionada {
-  box-shadow: 0 0 0 3px var(--oro), 0 0 26px rgba(201, 165, 72, 0.45);
+  box-shadow: 0 0 0 3px var(--rosa), 0 0 26px rgba(var(--rosa-rgb), 0.55);
 }
 
 .tecla-icono {

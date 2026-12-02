@@ -1,0 +1,28 @@
+.logo-may {
+  display: block;
+  overflow: visible;
+  color: var(--logo-color, currentColor);
+}
+
+.logo-luna {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+.logo-cinta {
+  stroke: currentColor;
+  stroke-width: 9;
+}
+
+.logo-cinta-acento {
+  stroke: var(--logo-acento, var(--rosa));
+}
+
+.logo-barbilla {
+  stroke-width: 8;
+}
+
+.logo-nudo {
+  fill: currentColor;
+}
